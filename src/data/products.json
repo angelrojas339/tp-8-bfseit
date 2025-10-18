@@ -1,0 +1,44 @@
+{
+  "relojes": [
+    {
+      "id": 1,
+      "nombre": "Reloj A Pila",
+      "precio": "USD 120",
+      "marca": "Casio",
+      "descripcion": "Un reloj clásico",
+      "imagen": "https://http2.mlstatic.com/D_NQ_NP_739272-MLA71539679010_092023-O.webp"
+    },
+    {
+      "id": 2,
+      "nombre": "Reloj Deportivo",
+      "precio": "USD 200",
+      "marca": "Gadnic",
+      "descripcion": "Ideal para actividades físicas.",
+      "imagen": "https://images.bidcom.com.ar/resize?src=https://www.bidcom.com.ar/publicacionesML/productos/RELMO17X/1000x1000-RELMO17A.jpg&h=400&q=100"
+    },
+    {
+      "id": 3,
+      "nombre": "Apple Watch",
+      "precio": "USD 500",
+      "marca": "Apple",
+      "descripcion": "Con múltiples funciones y conectividad.",
+      "imagen": "https://cdn2.fptshop.com.vn/unsafe/800x0/day_deo_apple_watch_sport_band_44mm_pink_sand_sm_ml_1_904294e036.jpg"
+    },
+    {
+      "id": 4,
+      "nombre": "Reloj Vintage Automático",
+      "precio": "USD 300",
+      "marca": "Seiko",
+      "descripcion": "Un estilo retro que nunca pasa de moda.",
+      "imagen": "https://img.chrono24.com/images/uhren/42337691-gjfak45q8dulga2w25wmcm83-ExtraLarge.jpg"
+    },
+    {
+      "id": 5,
+      "nombre": "Reloj de Lujo",
+      "precio": "USD 5000",
+      "marca": "Rolex",
+      "descripcion": "Exclusivo y sofisticado para eventos especiales.",
+      "imagen": "https://enigwatch.com/cdn/shop/articles/best-rolex-watch-under-5000-Article-Cover-197539.jpg?v=1695825133"
+    }
+  ]
+}
